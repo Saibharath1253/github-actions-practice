@@ -1,0 +1,14 @@
+name: first workflow
+on: 
+  push:
+jobs:
+  steps:
+    - name: first step
+      run: echo "welcome to github"
+
+    - name: second step
+      run: echo "this is my first workflow"
+
+    - name: third step
+      run: echo "learning ci with githb actions"
+
